@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="mamomart-container full-page">
+
+    <!-- HEADER -->
+    <div class="mart-header">
+        <h2>🛍️ Welcome to MaMoMart</h2>
+        <p>
+            Curated products to support breast health, comfort, and awareness.
+            Click to shop and learn more.
+        </p>
+    </div>
+
+    <!-- PRODUCT GRID -->
+    <div class="product-grid">
+
+        <!-- 1 -->
+        <div class="product-card">
+            <img src="{{ url_for('static', filename='images/awareness1.jpg') }}">
+            <h3>The Breast Health Guide</h3>
+            <p>A comprehensive guide on maintaining breast health.</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+
+        <!-- 2 -->
+        <div class="product-card">
+            <img src="{{ url_for('static', filename='images/awareness2.jpg') }}">
+            <h3>Understanding Breast Cancer</h3>
+            <p>Learn about early detection, symptoms, and care.</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+
+        <!-- 3 -->
+        <div class="product-card">
+            <img src="{{ url_for('static', filename='images/cream.jpg') }}">
+            <h3>Breast Massage Cream</h3>
+            <p>Nourishing cream to support elasticity and comfort.</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+
+        <!-- 4 -->
+        <div class="product-card">
+            <img src="{{ url_for('static', filename='images/vitamins.jpg') }}">
+            <h3>Health Supplement</h3>
+            <p>A blend of nutrients to support hormonal balance.</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+
+        <!-- 5 -->
+        <div class="product-card">
+            <img src="{{ url_for('static', filename='images/bra.jpg') }}">
+            <h3>Post-Surgery Comfort Bra</h3>
+            <p>Soft, supportive bra designed for post-surgery wear.</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+
+        <!-- 6 -->
+        <div class="product-card">
+            <img src="{{ url_for('static', filename='images/kit.jpg') }}">
+            <h3>Self-Examination Kit</h3>
+            <p>Empowering tool for home breast self-checks.</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+
+        <!-- 7 -->
+        <div class="product-card">
+            <img src="{{ url_for('static', filename='images/tea.jpg') }}">
+            <h3>Herbal Tea</h3>
+            <p>Supports relaxation and hormonal balance.</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+
+        <!-- 8 -->
+        <div class="product-card">
+            <img src="{{ url_for('static', filename='images/book.jpg') }}">
+            <h3>Breast Care Book</h3>
+            <p>Complete guide to breast health and awareness.</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,98 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="result-wrapper">
+
+    <!-- TITLE -->
+    <h1 class="result-title">PREDICTION RESULT</h1>
+
+    <!-- AI BANNER -->
+    <div class="ai-banner">
+        🔍 <strong>AI Prediction:</strong> The model predicts:
+        <b>{{ prediction }}</b>
+
+        {% if prediction == "Malignant" %}
+            ⚠ High Risk! Please visit a doctor immediately.
+        {% elif prediction == "Benign" %}
+            🔶 The detected mass is benign. However, take precautions: Regular check-ups, healthy diet, and self-examinations.
+        {% else %}
+            ✅ Everything looks normal.
+        {% endif %}
+    </div>
+
+    <!-- RESULT CARD (FIXED COLOR LOGIC) -->
+    <div class="result-card 
+        {% if prediction == 'Malignant' %}danger
+        {% elif prediction == 'Benign' %}benign
+        {% else %}safe{% endif %}">
+
+        {% if prediction == "Malignant" %}
+
+            <h2 class="danger-title">⚠ High Risk! Consult a Doctor Immediately</h2>
+            <p>
+                Your ultrasound scan indicates a high-risk condition. 
+                Please consult a healthcare provider as soon as possible.
+            </p>
+
+            <!-- YOUTUBE LINK -->
+            <a href="https://www.youtube.com/watch?v=RfL0H9IiU9s" target="_blank">
+                <button class="watch-btn red">
+                    🎥 Watch: Breast Cancer Awareness & Early Detection
+                </button>
+            </a>
+
+        {% elif prediction == "Benign" %}
+
+            <h2 class="benign-title">🔶 Benign Mass Detected</h2>
+            <p>
+                Your scan suggests a benign mass. While it's not immediately harmful,
+                consider regular screenings and a healthy lifestyle.
+            </p>
+
+            <ul>
+                <li>✅ Schedule regular medical check-ups</li>
+                <li>✅ Maintain a healthy diet & lifestyle</li>
+                <li>✅ Perform monthly self-examinations</li>
+            </ul>
+
+            <p class="extra-text">
+                Improve your breast health with yoga & relaxation:
+            </p>
+
+            <!-- YOUTUBE LINK -->
+            <a href="https://www.youtube.com/watch?v=H6i8rCNqHWA" target="_blank">
+                <button class="watch-btn yellow">
+                    🧘 Watch: Yoga for Breast Health
+                </button>
+            </a>
+
+        {% else %}
+
+            <h2 class="safe-title">✅ No Cancer Detected</h2>
+            <p>
+                Your scan does not indicate any signs of breast cancer.
+                Continue regular screenings and a healthy lifestyle.
+            </p>
+
+        {% endif %}
+
+    </div>
+
+    <!-- UPLOAD AGAIN BUTTON -->
+    <a href="/upload">
+        <button class="again-btn">🔁 Upload Another Image</button>
+    </a>
+
+    <!-- MAMOMART CTA -->
+    <div class="mart-cta">
+        <h2>🛍️ Need Breast Care Essentials?</h2>
+        <p>Check out our store for books, wellness products, and more.</p>
+
+        <a href="/mamomart">
+            <button class="mart-btn">Visit MaMoMart 🛒</button>
+        </a>
+    </div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,557 @@
+/* ===== BODY BACKGROUND ===== */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(to right, #f4f6f9 50%, #f8d7e1 50%);
+}
+
+/* DOCTOR IMAGE RIGHT */
+body::after {
+    content: "";
+    position: fixed;
+    right: 0;
+    top: 80px;
+    width: 45%;
+    height: 90%;
+    background: url('/static/doctor.png') no-repeat center bottom;
+    background-size: contain;
+    z-index: 0;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background: linear-gradient(90deg, #ff4d88, #e84374);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 18px 50px;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.nav-links a {
+    color: white;
+    margin-left: 25px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* ===== MAIN ===== */
+.main {
+    margin-top: 120px;
+    position: relative;
+    z-index: 2;
+}
+
+/* ================= LOGIN ================= */
+.login-page {
+    display: flex;
+    justify-content: flex-start;
+    padding-left: 8%;
+}
+
+.login-card {
+    background: white;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    width: 380px;
+    border: 2px solid #f2a1b2;
+    text-align: center;
+}
+
+/* ================= REGISTER ================= */
+.register-page {
+    display: flex;
+    justify-content: center;
+}
+
+.register-card {
+    background: white;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    width: 70%;
+    max-width: 900px;
+}
+
+/* ================= UPLOAD ================= */
+.upload-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.upload-title {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.file-input {
+    padding: 12px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    width: 400px;
+}
+
+.upload-btn {
+    margin-top: 15px;
+    background: #28a745;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+}
+
+/* ================= RESULT ================= */
+.result-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* TITLE */
+.result-title {
+    font-size: 28px;
+    font-weight: bold;
+    color: #2c5aa0;
+    margin-bottom: 20px;
+}
+
+/* AI BOX */
+.ai-box {
+    background: #cfe8ef;
+    padding: 18px;
+    border-radius: 8px;
+    width: 70%;
+    max-width: 900px;
+    margin-bottom: 25px;
+}
+
+/* RESULT CARD */
+.result-card {
+    background: #f5e3b8;
+    padding: 30px;
+    border-radius: 12px;
+    width: 70%;
+    max-width: 900px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* LIST */
+.result-list div {
+    background: #eee;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 6px;
+}
+
+/* BUTTONS */
+.yoga-btn {
+    margin-top: 20px;
+    background: #f4b400;
+    padding: 12px 20px;
+    border-radius: 8px;
+    border: none;
+}
+
+.upload-again {
+    margin-top: 25px;
+    background: #2c6ed5;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    border: none;
+}
+
+/* ===== FORM ===== */
+input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* ===== BUTTON ===== */
+button {
+    cursor: pointer;
+}
+
+/* LOGIN BUTTON */
+.login-btn {
+    width: 100%;
+    background: #2d3e5e;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+}
+
+/* REGISTER BUTTON */
+.register-btn {
+    background: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+}
+
+/* ================= QUESTIONS PAGE (FINAL PERFECT UI) ================= */
+
+.questions-page {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.question-card {
+    background: white;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+    width: 600px;
+    max-width: 90%;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+.question-card h2 {
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.question-group {
+    text-align: left;
+    margin-bottom: 18px;
+}
+
+.question-group label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    display: block;
+}
+
+.question-group select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    background: #f8f9fb;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.question-group select:focus {
+    border-color: #2c6ed5;
+    box-shadow: 0 0 0 2px rgba(44,110,213,0.2);
+}
+
+.next-btn {
+    margin-top: 25px;
+    width: 100%;
+    background: linear-gradient(90deg, #2c6ed5, #1e5bb8);
+    color: white;
+    padding: 14px;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+}
+
+.next-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* ===== MAMOMART ===== */
+.mamomart-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.mart-header {
+    background: #f8d7e1;
+    padding: 30px;
+    border-radius: 16px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    overflow: hidden;
+    transition: 0.3s;
+    text-align: center;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.buy-btn {
+    background: #e84374;
+    color: white;
+    margin: 15px;
+    padding: 10px;
+    width: calc(100% - 30px);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+    body::after {
+        width: 60%;
+    }
+
+    .register-card,
+    .result-card,
+    .ai-box {
+        width: 90%;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        background: #f4f6f9;
+    }
+
+    body::after {
+        display: none;
+    }
+
+    .login-page,
+    .register-page {
+        justify-content: center;
+        padding: 0;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* ================= FINAL UPLOAD ================= */
+
+.upload-box {
+    background: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+    text-align: center;
+}
+
+.title {
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+/* FILE INPUT (BLUE GLOW LIKE IMAGE) */
+.file-upload input[type="file"] {
+    width: 520px;
+    max-width: 90%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 2px solid #4a90e2;
+    background: #eef4fb;
+    box-shadow: 0 0 0 3px rgba(74,144,226,0.2);
+}
+
+/* BUTTON */
+.info-btn {
+    margin-top: 15px;
+    background: #2e8b57;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    border: none;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+/* ================= FINAL RESULT ================= */
+
+.result-wrapper {
+    text-align: center;
+}
+
+/* TITLE */
+.result-title {
+    color: #2c6ed5;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+/* AI BANNER */
+.ai-banner {
+    background: #bcdde6;
+    padding: 16px;
+    border-radius: 8px;
+    width: 70%;
+    margin: auto;
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+
+/* RESULT CARD */
+.result-card {
+    width: 70%;
+    margin: auto;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+}
+
+/* COLORS (FIXED — NO :has) */
+.result-card.danger {
+    background: #f8d7da;
+}
+
+.result-card.benign {
+    background: #f5e3b8;
+}
+
+.result-card.safe {
+    background: #c8e6c9;
+}
+
+/* TITLES */
+.danger-title { color: #a94442; }
+.benign-title { color: #8a6d3b; }
+.safe-title { color: #2e7d32; }
+
+/* LIST */
+.result-card ul {
+    list-style: none;
+    padding: 0;
+}
+
+.result-card ul li {
+    background: #eee;
+    margin: 8px 0;
+    padding: 12px;
+    border-radius: 6px;
+}
+
+/* WATCH BUTTON */
+.watch-btn {
+    margin-top: 15px;
+    padding: 12px 22px;
+    border-radius: 8px;
+    border: none;
+    color: white;
+    font-size: 15px;
+}
+
+.watch-btn.red { background: #dc3545; }
+.watch-btn.yellow { background: #f4b400; color: black; }
+
+/* UPLOAD AGAIN */
+.again-btn {
+    margin-top: 20px;
+    background: #2c6ed5;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    border: none;
+}
+
+/* MAMOMART CTA */
+.mart-cta {
+    margin-top: 40px;
+    background: #f1f3f4;
+    padding: 30px;
+    border-radius: 12px;
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.mart-btn {
+    background: #2e8b57;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    border: none;
+}
+/* ================= LOGIN FINAL PERFECT ================= */
+
+.login-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 90vh;
+    padding-left: 10%;   /* pushes content nicely right */
+}
+
+/* TEXT ABOVE LOGIN */
+.bg-text h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.bg-text p {
+    max-width: 500px;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+/* LOGIN CARD */
+.login-card {
+    max-width: 420px;
+    padding: 35px;
+    border-radius: 16px;
+    border: 2px solid #f2a1b2;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+/* INPUTS */
+.login-card input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* BUTTON */
+.login-btn {
+    width: 100%;
+    background: #2d3e5e;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+}
+
+/* REGISTER LINK */
+.register-link {
+    margin-top: 10px;
+    font-size: 14px;
+}

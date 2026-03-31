@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="questions-page">
+
+    <div class="question-card">
+
+        <h2>📝 Health Questionnaire</h2>
+        <p class="subtitle">Please answer these questions before uploading your image.</p>
+
+        <form method="POST">
+
+            <div class="question-group">
+                <label>1. Do you have a family history of breast cancer?</label>
+                <select required>
+                    <option value="">Select an option</option>
+                    <option>Yes</option>
+                    <option>No</option>
+                    <option>Not Sure</option>
+                </select>
+            </div>
+
+            <div class="question-group">
+                <label>2. Have you noticed any lumps in your breast?</label>
+                <select required>
+                    <option value="">Select an option</option>
+                    <option>Yes</option>
+                    <option>No</option>
+                    <option>Not Sure</option>
+                </select>
+            </div>
+
+            <div class="question-group">
+                <label>3. Have you been experiencing breast pain?</label>
+                <select required>
+                    <option value="">Select an option</option>
+                    <option>Yes, frequently</option>
+                    <option>Sometimes</option>
+                    <option>No</option>
+                </select>
+            </div>
+
+            <div class="question-group">
+                <label>4. Have you noticed any skin changes on your breast?</label>
+                <select required>
+                    <option value="">Select an option</option>
+                    <option>Yes</option>
+                    <option>No</option>
+                    <option>Not Sure</option>
+                </select>
+            </div>
+
+            <div class="question-group">
+                <label>5. Have you experienced any nipple discharge?</label>
+                <select required>
+                    <option value="">Select an option</option>
+                    <option>Yes</option>
+                    <option>No</option>
+                    <option>Not Sure</option>
+                </select>
+            </div>
+
+            <button type="submit" class="next-btn">Next ➡</button>
+
+        </form>
+
+    </div>
+
+</div>
+
+{% endblock %}

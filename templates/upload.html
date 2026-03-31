@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="upload-box">
+
+    <h2 class="title">Upload Your Ultrasound Image</h2>
+
+    <form action="/predict" method="POST" enctype="multipart/form-data">
+
+        <div class="file-upload">
+            <input type="file" name="file" required>
+        </div>
+
+        <button type="submit" class="info-btn">Upload & Predict</button>
+
+    </form>
+
+    <p class="footer-text">© 2025 MaMoCare - Your Health Matters ❤️</p>
+
+</div>
+
+{% endblock %}
