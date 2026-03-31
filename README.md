@@ -10,11 +10,11 @@ This project was developed as part of my academic work in AI and focuses on solv
 
 ---
 
-## 🧠 How the AI Model Works
+##  How the AI Model Works
 
 The prediction system is based on a **Convolutional Neural Network (CNN)** trained on a breast ultrasound dataset.
 
-### 🔬 Model Details:
+###  Model Details:
 
 * Model Type: **CNN (Deep Learning)**
 * Framework: **TensorFlow / Keras**
@@ -25,7 +25,7 @@ The prediction system is based on a **Convolutional Neural Network (CNN)** train
   * Malignant
   * Normal
 
-### ⚙️ Training Process:
+###  Training Process:
 
 * Image preprocessing (resizing, normalization)
 * Dataset split (training / validation)
@@ -80,7 +80,7 @@ Mamocare/
 
 ---
 
-## ▶️ How to Run Locally
+## How to Run Locally
 
 ```bash
 git clone https://github.com/your-username/Mamocare-AI.git
@@ -98,20 +98,15 @@ http://127.0.0.1:5000/
 
 ---
 
-## 📸 Screenshots
 
-(Add your screenshots here)
-
----
-
-## 🚧 Future Improvements
+## 🚧 Future
+provements
 
 * Improve model accuracy using larger datasets
 * Add Grad-CAM visualization for explainability
 * Deploy the application on cloud (Render/AWS)
 * Integrate doctor consultation or chat support
 
----
 
 ## 👨‍💻 Author
 
