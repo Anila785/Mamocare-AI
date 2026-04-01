@@ -96,11 +96,35 @@ Then open:
 http://127.0.0.1:5000/
 ```
 
+## 📸 Screenshots
+
+### 🔐 Login Page
+![Login](screenshots/login-page.png)
+
+### ❓ Question Page
+![Questions](screenshots/questions-page.png)
+
+### 📤 Upload Page
+![Upload](screenshots/upload-page.png)
+
+### 🧠 Results
+
+#### ✅ Benign
+![Benign](screenshots/benign-result.png)
+
+#### ⚠️ Malignant
+![Malignant](screenshots/malignant-result.png)
+
+#### 🟢 Normal
+![Normal](screenshots/normal-result.png)
+
+### 🛒 Mamomart Page
+![Mamomart](screenshots/mamomart-page.png)
+
+
 ---
 
-
-## 🚧 Future
-provements
+## 🚧 Future Improvements
 
 * Improve model accuracy using larger datasets
 * Add Grad-CAM visualization for explainability
